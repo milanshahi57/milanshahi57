@@ -1,15 +1,15 @@
 # <p align="center">👋 Hi, I'm Milan Shahi</p>
 
 <p align="center">
-  <strong>Full-stack Django Developer | React.js Learner</strong>
+  <strong>Full-stack Django Developer | Open to Backend / Django Internships</strong>
 </p>
 
 <p align="center">
-  Building web applications, learning modern frontend technologies, and improving my development skills one project at a time.
+  I build web applications with Python and Django, and I'm currently strengthening my React.js skills.
 </p>
 
 <p align="center">
-  📍 Nepal &nbsp;|&nbsp; 💻 Web Development &nbsp;|&nbsp; 🌱 Learning
+  📍 Nepal &nbsp;|&nbsp; 🎓 B.Sc. CSIT, Tribhuvan University &nbsp;|&nbsp; 🤝 Open to internships
 </p>
 
 ---
@@ -17,19 +17,18 @@
 ## 💫 About Me
 
 - 🎓 B.Sc. CSIT, Tribhuvan University.
-- 💻 Hands-on experience with Python, Django, HTML, CSS and JavaScript.
-- ⚛️ Currently strengthening my React.js and modern frontend development skills.
 - 🏢 Completed a Full-Stack Django Internship at XDezo Technologies.
-- 🚀 Interested in building responsive, user-friendly web applications.
-- 🤝 Open to internship opportunities and collaborative projects.
+- 💻 Hands-on experience with Python, Django, HTML, CSS and JavaScript.
+- ⚛️ Currently strengthening my React.js and modern frontend skills.
+- 🎯 Looking for: a backend or full-stack Django internship or junior role in Nepal.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎓 Sikshya Kendra – Student Resource Portal
+### 🎓 [Sikshya Kendra – Student Resource Portal](https://github.com/milanshahi57/Shikshya-Kendra)
 
-My final-year academic project, developed to help students access educational resources.
+My final-year academic project, built to help students access educational resources.
 
 - Academic notes, past examination questions and educational resources.
 - MCQ-based quiz functionality.
@@ -38,23 +37,24 @@ My final-year academic project, developed to help students access educational re
 
 **Tech:** Python · Django · HTML · CSS · JavaScript · SQLite/MySQL
 
-### 📅 Event Management System
+### 📅 [Event Management System](https://github.com/milanshahi57/Event_Management_System)
 
-Developed during my Full-Stack Django Internship at XDezo Technologies.
+Built during my Full-Stack Django Internship at XDezo Technologies.
 
 - Role-based workflows for administrators, participants and organizers.
 - Event creation and management.
 - Venue and booking management.
 - Ticket pricing and booking limit management.
 
-**Tech:** Python · Django · MySQL · HTML · CSS · JavaScript · Bootstrap
+**Tech:** Python · Django · SQLite/MySQL · HTML · CSS · JavaScript · Bootstrap
 
-### 💻 Frontend Practice Projects
+### 🛒 [NepStore – E-commerce Store](https://github.com/milanshahi57/nepstore)
 
-A collection of frontend practice projects focused on improving my understanding of web interfaces and responsive layouts.
+A Django-based online store with a custom admin panel.
 
-**Tech:** HTML · CSS · JavaScript
+**Tech:** Python · Django · HTML · CSS · JavaScript
 
+---
 
 ## 🛠️ Tech Stack
 
@@ -91,12 +91,10 @@ A collection of frontend practice projects focused on improving my understanding
 
 ## 📚 Currently Learning
 
-- React.js and component-based architecture.
-- React Hooks and state management.
-- React Router and Context API.
+- React.js: hooks, state management, React Router and Context API.
 - Redux Toolkit fundamentals.
-- REST API integration using Fetch and Axios.
-- Building reusable and responsive UI components.
+- REST API integration with Fetch and Axios.
+- Building REST APIs with Django REST Framework.
 
 ---
 
@@ -118,7 +116,7 @@ A collection of frontend practice projects focused on improving my understanding
   <a href="https://github.com/milanshahi57">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <!-- Add your actual LinkedIn profile URL here -->
+ 
 </p>
 
 <p align="center">
