@@ -16,7 +16,7 @@
 
 ## 💫 About Me
 
-- 🎓 B.Sc. CSITs, Tribhuvan University.
+- 🎓 B.Sc. CSIT, Tribhuvan University.
 - 💻 Hands-on experience with Python, Django, HTML, CSS and JavaScript.
 - ⚛️ Currently strengthening my React.js and modern frontend development skills.
 - 🏢 Completed a Full-Stack Django Internship at XDezo Technologies.
@@ -55,9 +55,6 @@ A collection of frontend practice projects focused on improving my understanding
 
 **Tech:** HTML · CSS · JavaScript
 
-> Project repositories: Add links to the actual repositories above before publishing.
-
----
 
 ## 🛠️ Tech Stack
 
