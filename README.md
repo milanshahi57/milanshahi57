@@ -1,7 +1,7 @@
 # <p align="center">👋 Hi, I'm Milan Shahi</p>
 
 <p align="center">
-  <strong>Full-stack Django Developer | Open to Backend / Django Internships</strong>
+  <strong>Full-stack Django Developer</strong>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 - 🏢 Completed a Full-Stack Django Internship at XDezo Technologies.
 - 💻 Hands-on experience with Python, Django, HTML, CSS and JavaScript.
 - ⚛️ Currently strengthening my React.js and modern frontend skills.
-- 🎯 Looking for: a backend or full-stack Django internship or junior role in Nepal.
+- 🎯 To grow into a skilled developer and build products people actually use.
 
 ---
 
